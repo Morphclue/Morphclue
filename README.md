@@ -7,7 +7,7 @@ My focus lies on open source development and helping other developers when I hav
 
 #### 👷 Check out what I'm currently working on
 
-- [Morphclue/the-nature-of-code](https://github.com/Morphclue/the-nature-of-code) (today) - Angular project for &#34;The nature of code&#34; by Daniel Shiffman
+- [Morphclue/the-nature-of-code](https://github.com/Morphclue/the-nature-of-code) (1 day ago) - Angular project for &#34;The nature of code&#34; by Daniel Shiffman
 - [Morphclue/advent-of-code](https://github.com/Morphclue/advent-of-code) (1 week ago) - Advent of code solutions 🎄
 - [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) (1 week ago) - WakaTime-Plugin for the Elgato Streamdeck 
 - [Morphclue/apollusia](https://github.com/Morphclue/apollusia) (4 weeks ago) - Calendar tool for coordinating meetings
