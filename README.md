@@ -7,10 +7,10 @@ My focus lies on open source development and helping other developers when I hav
 
 #### 👷 Check out what I'm currently working on
 
-- [Morphclue/the-nature-of-code](https://github.com/Morphclue/the-nature-of-code) (1 day ago) - Angular project for &#34;The nature of code&#34; by Daniel Shiffman
+- [Morphclue/the-nature-of-code](https://github.com/Morphclue/the-nature-of-code) (2 days ago) - Angular project for &#34;The nature of code&#34; by Daniel Shiffman
 - [Morphclue/advent-of-code](https://github.com/Morphclue/advent-of-code) (1 week ago) - Advent of code solutions 🎄
-- [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) (1 week ago) - WakaTime-Plugin for the Elgato Streamdeck 
-- [Morphclue/apollusia](https://github.com/Morphclue/apollusia) (4 weeks ago) - Calendar tool for coordinating meetings
+- [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) (2 weeks ago) - WakaTime-Plugin for the Elgato Streamdeck 
+- [Morphclue/apollusia](https://github.com/Morphclue/apollusia) (1 month ago) - Calendar tool for coordinating meetings
 - [Morphclue/ygo-bubble-tea](https://github.com/Morphclue/ygo-bubble-tea) (4 months ago) - CLI for Yu-Gi-Oh! cards made with Bubble Tea
 
 #### 🌱 My latest projects
@@ -23,7 +23,7 @@ My focus lies on open source development and helping other developers when I hav
 
 #### 🔭 Latest releases I've contributed to
 
-- [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) ([v2.0.1](https://github.com/Morphclue/streamdeck-wakatime/releases/tag/v2.0.1), 1 week ago) - WakaTime-Plugin for the Elgato Streamdeck 
+- [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) ([v2.0.1](https://github.com/Morphclue/streamdeck-wakatime/releases/tag/v2.0.1), 2 weeks ago) - WakaTime-Plugin for the Elgato Streamdeck 
 - [Morphclue/apollusia](https://github.com/Morphclue/apollusia) ([v1.0.0](https://github.com/Morphclue/apollusia/releases/tag/v1.0.0), 6 months ago) - Calendar tool for coordinating meetings
 - [Morphclue/ygo-bubble-tea](https://github.com/Morphclue/ygo-bubble-tea) ([v1.0.0](https://github.com/Morphclue/ygo-bubble-tea/releases/tag/v1.0.0), 3 years ago) - CLI for Yu-Gi-Oh! cards made with Bubble Tea
 
