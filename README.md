@@ -7,9 +7,9 @@ My focus lies on open source development and helping other developers when I hav
 
 #### 👷 Check out what I'm currently working on
 
-- [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) (2 days ago) - WakaTime-Plugin for the Elgato Streamdeck 
+- [Morphclue/streamdeck-wakatime](https://github.com/Morphclue/streamdeck-wakatime) (3 days ago) - WakaTime-Plugin for the Elgato Streamdeck 
 - [Morphclue/the-nature-of-code](https://github.com/Morphclue/the-nature-of-code) (1 week ago) - Angular project for &#34;The nature of code&#34; by Daniel Shiffman
-- [Morphclue/advent-of-code](https://github.com/Morphclue/advent-of-code) (2 weeks ago) - Advent of code solutions 🎄
+- [Morphclue/advent-of-code](https://github.com/Morphclue/advent-of-code) (3 weeks ago) - Advent of code solutions 🎄
 - [Morphclue/apollusia](https://github.com/Morphclue/apollusia) (1 month ago) - Calendar tool for coordinating meetings
 - [Morphclue/ygo-bubble-tea](https://github.com/Morphclue/ygo-bubble-tea) (4 months ago) - CLI for Yu-Gi-Oh! cards made with Bubble Tea
 
